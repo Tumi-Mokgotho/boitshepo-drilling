@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gallery | Boitshepo Drilling</title>
+    <link rel="stylesheet" href="gallery.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <header>
+        <h1 class="logo">Boitshepo <span>Drilling</span></h1>
+        <nav id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contacts.html">Contacts</a>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+    </header>
+
+    <section class="gallery-section">
+        <div class="services-header">
+            <h1>Our <span>Work in Action</span></h1>
+            <p>View some of our recent drilling projects</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">[Drilling Rig Photo]</div>
+            <div class="gallery-item">[Completed Well Photo]</div>
+            <div class="gallery-item">[Pump Installation Photo]</div>
+            <div class="gallery-item">[Team at Work Photo]</div>
+            <div class="gallery-item">[Water Testing Photo]</div>
+            <div class="gallery-item">[Farm Irrigation Photo]</div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Boitshepo Drilling. All rights reserved. | Licensed & Insured </p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

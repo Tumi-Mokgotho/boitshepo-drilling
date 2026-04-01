@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Our Services | Boitshepo Drilling</title>
+    <link rel="stylesheet" href="services.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <header>
+        <h1 class="logo">Boitshepo <span>Drilling</span></h1>
+        <nav id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contacts.html">Contacts</a>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+    </header>
+
+    <section class="services-page">
+        <div class="services-header">
+            <h1>Our <span>Services</span></h1>
+            <p>Comprehensive water well solutions for every need</p>
+        </div>
+        <div class="services-full-grid">
+            <div class="service-full-card">
+                <h3>Residential Drilling</h3>
+                <p>We provide complete water well solutions for homes, ensuring your family has access to clean, reliable water. Our services include site evaluation, drilling, casing, pump installation, and water quality testing.</p>
+                <ul>
+                    <li>✓ Custom residential wells</li>
+                    <li>✓ Pump installation & repair</li>
+                    <li>✓ Water quality testing</li>
+                    <li>✓ Emergency service available</li>
+                </ul>
+            </div>
+            <div class="service-full-card">
+                <h3>Agricultural & Irrigation</h3>
+                <p>Keep your crops and livestock thriving with high-capacity agricultural wells. We design and install systems that meet the demanding needs of farms, orchards, and livestock operations.</p>
+                <ul>
+                    <li>✓ High-yield wells</li>
+                    <li>✓ Irrigation system integration</li>
+                    <li>✓ Livestock watering solutions</li>
+                    <li>✓ Ongoing maintenance</li>
+                </ul>
+            </div>
+            <div class="service-full-card">
+                <h3>Commercial & Municipal</h3>
+                <p>From business complexes to municipal water supplies, we have the expertise and equipment to handle large-scale drilling projects with precision and efficiency.</p>
+                <ul>
+                    <li>✓ Industrial-scale drilling</li>
+                    <li>✓ Municipal water systems</li>
+                    <li>✓ Regulatory compliance</li>
+                    <li>✓ Project management</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Boitshepo Drilling. All rights reserved. | Licensed & Insured </p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>About Us | Boitshepo Drilling</title>
+    <link rel="stylesheet" href="about.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <header>
+        <h1 class="logo">Boitshepo <span>Drilling</span></h1>
+        <nav id="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contacts.html">Contacts</a>
+        </nav>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+    </header>
+
+    <section class="about-section">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About Boitshepo Drilling</h2>
+                <p>For over 30 years, Boitshepo Drilling has been providing reliable water well solutions to families, farms, and businesses across the region. As a family-owned company, we understand the importance of water security and take pride in delivering quality workmanship on every project.</p>
+                <p>Our team of experienced professionals uses modern drilling equipment and techniques to ensure efficient, safe, and long-lasting water wells. We handle everything from geological surveys and permit acquisition to drilling, casing, and pump installation.</p>
+                <p>At Boitshepo Drilling, we believe in transparency, honesty, and exceptional service. We're committed to helping you find the pure water source you deserve.</p>
+            </div>
+            <div class="about-image">
+                <p style="color:#666;">[Company Image]</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Boitshepo Drilling. All rights reserved. | Licensed & Insured </p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

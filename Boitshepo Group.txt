@@ -1,0 +1,141 @@
+Visual Blueprint: "Deep Rock Hydro Solutions"
+Color Palette
+Primary: Dark Slate Blue (#2C3E66) — Represents water and stability.
+
+Secondary: Rustic Orange (#E67E22) — Represents the heavy machinery, drill bits, and calls to action.
+
+Accent: Clean White (#FFFFFF) & Industrial Gray (#BDC3C7).
+
+Text: Dark Gray (#2C2C2C).
+
+Typography
+Headings: Oswald or Montserrat (Bold, industrial, strong).
+
+Body: Open Sans or Roboto (Clean, readable, professional).
+
+Page by Page Layout
+Page 1: Homepage (The "Hook")
+1. Hero Section (Above the Fold)
+
+Visual: A full-width, high-definition background video or image loop.
+
+Image Idea: Close-up of a massive drill rig piercing through hard rock, with water bursting out from the side. Alternatively, a drone shot of a rig next to a clear blue lake.
+
+Overlay: A dark gradient overlay to make text pop.
+
+Headline: "Precision Drilling. Pure Water. Peace of Mind."
+
+Sub-headline: "Family-owned for 30 years. Specializing in residential, agricultural, and commercial boreholes."
+
+CTA Button: [Get a Free Quote] (Orange, large, glowing slightly).
+
+Trust Badge: "Licensed & Insured | 24/7 Emergency Service" in small text below the button.
+
+2. The "We Know Water" Strip
+
+A simple, clean bar with three icons:
+
+🚛 Fleet Size: "12 Modern Rigs"
+
+🏆 Experience: "5,000+ Wells Drilled"
+
+📍 Coverage: "Serving [Your County/State]"
+
+3. Services Overview (3-Column Grid)
+
+Layout: Three cards with icons.
+
+Card 1: Residential Drilling (Icon: House with a water droplet)
+
+Card 2: Agricultural & Irrigation (Icon: Sprinkler / Tractor)
+
+Card 3: Commercial & Municipal (Icon: Factory / City Skyline)
+
+Interaction: Cards lift slightly on hover. Each card has a "Learn More →" link.
+
+4. The Process (Visual Timeline)
+
+Title: "From Ground to Tap in 4 Steps"
+
+Layout: Horizontal steps with icons and arrows.
+
+Geological Survey (Magnifying glass over map)
+Permit Acquisition (Paper document) - Shows they handle bureaucracy.
+Drilling & Casing (Drill icon)
+Pump Installation & Purity Test (Test tube icon)
+5. Social Proof / Gallery
+
+Left Side: A Google Reviews widget showing 4.9 stars with testimonials.
+
+Right Side: A "Before & After" or "Work in Progress" gallery slider showing mud pits turning into clean well caps.
+
+6. Footer
+
+Simple grid: Contact Info (Phone, Email, 24/7 Emergency line), Quick Links, Service Area Map, Social Media Icons.
+
+Page 2: About Us (The "Trust" Page)
+Layout: Split Screen
+
+Left Side (Text): "Why [Company Name]?"
+
+Story about local roots.
+
+Highlight that they don't just drill holes; they find water.
+
+Mention specific drilling methods (e.g., "We use Mud Rotary & Air Hammer technology to penetrate the hardest granite").
+
+Right Side (Visual):
+
+A professional portrait of the owner (dirty hands, hard hat, smiling) not a stock photo.
+
+Or, a collage of the team standing in front of the fleet of rigs.
+
+Page 3: Services / Technology (The "Geek Out" Page)
+Layout: Alternating Rows
+
+Row 1:
+
+Image: Drilling rig on a residential property (protected by plywood barriers to show safety).
+
+Text: Residential Drilling. "We drill from 100ft to 1000ft. We handle casing, sanitary seals, and connect to your existing plumbing."
+
+Row 2:
+
+Image: Close-up of a submersible pump and piping.
+
+Text: Pump Installation & Repair. "Don't just drill it, seal it. We install high-efficiency variable frequency drives (VFDs) to save you money on electricity."
+
+Page 4: Gallery / Portfolio (The "Proof" Page)
+Layout: Masonry Grid (Waterfall style)
+
+Thumbnails should be clickable to enlarge.
+
+Image Ideas:
+
+Water flowing heavily out of a casing (shows success).
+The "mud pit" and the rig (shows hard work).
+A finished, clean wellhead with a blue cap in a manicured lawn.
+A massive rig on a farm during golden hour.
+Page 5: Contact / Quote (The "Conversion")
+Layout: 50/50 Split
+
+Left Side (Form):
+
+Fields: Name, Email, Phone, Address of property, Drop-down menu: "Depth estimate?" (100-300ft, 300-600ft, 600ft+), Text area: "Describe your water needs."
+
+CTA: "Request On-Site Evaluation" (Big orange button).
+
+Right Side (Map & Info):
+
+Embedded Google Map showing service radius.
+
+List of towns/counties served.
+
+Emergency number in bold red.
+
+Mobile & UX Considerations
+Sticky Header: The navigation menu should stay at the top when scrolling. The "Call Now" button should be prominent on mobile.
+
+Loading Speed: Use compressed images (WebP format). Drilling rig photos are high-detail; they must load fast.
+
+The "Floating" CTA: On mobile, have a floating bar at the bottom with two buttons: 📞 Call Now and 📧 Get Quote.
